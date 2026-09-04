@@ -22,7 +22,7 @@
 ```bash
 pip install -r requirements.txt
 streamlit run app.py## 🎬 دموی پروژه
-[برای مشاهده فیلم اینجا کلیک کنید](./sports-ai-advisor-demo.mp4)
+[مشاهده پروژه در گیت‌هاب](https://github.com/ZahraSportAI/sports-ai-advisor)
 🔗 لینک 
 ساخته شده توسط زهرا احمدی - توسعه‌دهنده‌ی هوش مصنوعی
 https://github.com/ZahraSportAI/sports-ai-advisor
