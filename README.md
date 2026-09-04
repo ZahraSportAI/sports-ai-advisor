@@ -24,5 +24,5 @@ pip install -r requirements.txt
 streamlit run app.py## 🎬 دموی پروژه
 [مشاهده پروژه در گیت‌هاب](https://github.com/ZahraSportAI/sports-ai-advisor)
 🔗 لینک 
-ساخته شده توسط زهرا احمدی - توسعه‌دهنده‌ی هوش مصنوعی
+ساخته شده توسط زهرا احمدی - توسعه‌ دهنده‌ی هوش مصنوعی
 https://github.com/ZahraSportAI/sports-ai-advisor
