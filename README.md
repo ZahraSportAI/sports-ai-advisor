@@ -2,14 +2,14 @@
 
 یک سیستم مشاوره‌ی هوشمند مبتنی بر **Agent Design** و **RAG** که به سوالات تخصصی حوزه‌ی ورزش و فیزیولوژی پاسخ می‌دهد.
 
-## ✨ ویژگی‌ها
+✨ ویژگی‌ها
 
 - **موتور جستجوی هوشمند** با LangChain و ChromaDB
 - **ایجنت با حافظه** برای درک سوالات مبهم
 - **رابط کاربری وب** با Streamlit
 - **کاملاً آفلاین** با مدل‌های HuggingFace
 
-## 🛠️ تکنولوژی‌ها
+🛠️ تکنولوژی‌ها
 
 - Python
 - LangChain
@@ -17,14 +17,12 @@
 - HuggingFace Embeddings
 - Streamlit
 
-## 🚀 نحوه‌ی اجرا
+🚀 نحوه‌ی اجرا
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
-🎬 دموی پروژه
-برای مشاهده فیلم اینجا کلیک کنید
-
+streamlit run app.py## 🎬 دموی پروژه
+[برای مشاهده فیلم اینجا کلیک کنید](./sports-ai-advisor-demo.mp4)
 🔗 لینک 
 ساخته شده توسط زهرا احمدی - توسعه‌دهنده‌ی هوش مصنوعی
 https://github.com/ZahraSportAI/sports-ai-advisor
