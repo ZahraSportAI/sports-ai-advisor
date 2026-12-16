@@ -115,19 +115,20 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/ZahraSportAI/sports-ai-advisor.git
+cd sports-ai-advisor
 ```
 
 Install dependencies:
 
 ```bash
 pip install -r requirements-day14.txt
+```
 
 Run the project:
 
 ```bash
 python day14_sports_project_final.py
 ```
-
 ## Limitations
 
 - The dataset contains only 10 synthetic samples.
