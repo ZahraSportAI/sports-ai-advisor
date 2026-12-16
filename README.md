@@ -99,8 +99,6 @@ Both test predictions were higher than the actual values. However, the test set 
 ## Project Structure
 
 ```text
-## Project Structure
-
 sports-ai-advisor/
 │
 ├── day14_sports_project_final.py
