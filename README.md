@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-This project explores machine learning techniques to predict athletes' body fat percentage using basic physical and body composition features.
+This project explores machine learning techniques for predicting athletes' body fat percentage using basic physical and body composition features.
 
-The project focuses on comparing different feature selection strategies, evaluating model performance through cross-validation, and analyzing prediction errors on an independent test set.
+The main objectives are to compare different feature selection strategies, evaluate model performance through cross-validation, and analyze prediction errors on an independent test set.
 
-**Note:** This is an educational and exploratory project based on a small synthetic dataset. The results should not be considered scientifically validated or suitable for real-world athlete assessment.
+**Note:** This is an educational and exploratory project based on a small synthetic dataset. The results are not scientifically validated and should not be used for real-world athlete assessment.
 
 ## Dataset
 
@@ -85,23 +85,25 @@ Both test predictions were higher than the actual values. However, the test set 
 ## Visualizations
 
 ### Feature Importance
+
 ![Feature Importance](images/feature_importance.png)
 
 ### Residual Analysis
+
 ![Residual Analysis](images/residual_analysis.png)
 
 ### Actual vs Predicted
+
 ![Actual vs Predicted](images/actual_vs_predicted.png)
 
 ## Project Structure
 
 ```text
-day14_sports_project/
+sports-ai-advisor/
 │
 ├── day14_sports_project_final.py
 ├── README.md
-├── requirements.txt
-├── .gitignore
+├── requirements-day14.txt
 │
 └── images/
     ├── feature_importance.png
@@ -111,24 +113,25 @@ day14_sports_project/
 
 ## Installation
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/ZahraSportAI/sports-ai-advisor.git
 cd sports-ai-advisor
 ```
 
-Install dependencies:
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements-day14.txt
 ```
 
-Run the project:
+### 3. Run the project
 
 ```bash
 python day14_sports_project_final.py
 ```
+
 ## Limitations
 
 - The dataset contains only 10 synthetic samples.
