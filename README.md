@@ -86,15 +86,15 @@ Both test predictions were higher than the actual values. However, the test set 
 
 ### Feature Importance
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](images/body-fat-prediction-plot_1.png)
 
 ### Residual Analysis
 
-![Residual Analysis](images/residual_analysis.png)
+![Residual Analysis](images/body-fat-prediction-plot_2.png)
 
 ### Actual vs Predicted
 
-![Actual vs Predicted](images/actual_vs_predicted.png)
+![Actual vs Predicted](images/body-fat-prediction-plot_3.png)
 
 ## Project Structure
 
