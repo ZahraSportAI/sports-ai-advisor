@@ -114,8 +114,7 @@ day14_sports_project/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd day14_sports_project
+git clone https://github.com/ZahraSportAI/sports-ai-advisor.git
 ```
 
 Install dependencies:
