@@ -99,6 +99,8 @@ Both test predictions were higher than the actual values. However, the test set 
 ## Project Structure
 
 ```text
+## Project Structure
+
 sports-ai-advisor/
 │
 ├── day14_sports_project_final.py
@@ -106,9 +108,9 @@ sports-ai-advisor/
 ├── requirements-day14.txt
 │
 └── images/
-    ├── feature_importance.png
-    ├── residual_analysis.png
-    └── actual_vs_predicted.png
+    ├── body-fat-prediction-plot_1.png
+    ├── body-fat-prediction-plot_2.png
+    └── body-fat-prediction-plot_3.png
 ```
 
 ## Installation
