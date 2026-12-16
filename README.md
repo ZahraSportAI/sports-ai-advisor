@@ -121,7 +121,7 @@ cd day14_sports_project
 Install dependencies:
 
 ```bash
-pip install -r requirements-day14.txt```
+pip install -r requirements-day14.txt
 
 Run the project:
 
